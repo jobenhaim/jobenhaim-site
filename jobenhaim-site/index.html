@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jonathan Ben Haim — Creative Lead, AI Video, Motion &amp; 3D</title>
+  <meta name="description" content="Jonathan (Jo) Ben Haim — creative lead working across AI video, motion and 3D. Tel Aviv." />
+  <meta property="og:title" content="Jonathan Ben Haim" />
+  <meta property="og:description" content="Creative lead — AI video, motion & 3D. Tel Aviv." />
+  <meta property="og:image" content="https://i.vimeocdn.com/video/2087305902-73fa0cc5e0e3aeaf51860cb920cc9ab6e2aebd193d729dc3a62ad6bb92192172-d_1280?region=us" />
+  <meta name="theme-color" content="#0b0b0a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23ecebe6'%3EJo%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="nav__logo">Jo Ben Haim</a>
+    <nav class="nav__links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <canvas class="hero__canvas hero__canvas--2d" aria-hidden="true" hidden></canvas>
+      <div class="hero__text">
+        <h1 class="hero__name fade">Jonathan <em>Ben Haim</em></h1>
+        <p class="hero__role fade">Creative lead — AI video, motion &amp; 3D. Tel Aviv.</p>
+      </div>
+      <a href="#work" class="hero__scroll fade">Scroll</a>
+
+      <!-- Temporary: switch between 3D concepts while we decide -->
+      <div class="explore" role="group" aria-label="3D concept">
+        <button data-hero="waves">Ocean</button>
+        <button data-hero="current">Current</button>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="label">Work</div>
+      <div class="grid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="label">About</div>
+      <div class="about__body">
+        <p class="about__lead reveal">I'm Jo — born in Peru, living in Tel Aviv. I shape clean, simple visuals into edits that feel <em>rhythmic</em> and <em>intentional</em>.</p>
+        <div class="about__cols">
+          <p class="reveal">I come up with the idea, write the script and run the production behind it, leading design, motion, 3D and AI as one workflow. Lately I direct AI-generated films end to end, and I still love being behind a camera.</p>
+          <p class="reveal">Off-screen I'm happiest between the sky and the ocean: I dive, I spent 2.5 years as a surf instructor, and you'll usually find me with Koda, my rescue dog. And Peruvian food, always.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact__top">
+        <div class="label">Contact</div>
+        <p class="contact__status"><span class="dot"></span>Available for new projects</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__main">
+          <h2 class="contact__title reveal">Let's make<br />something <em>together.</em></h2>
+          <p class="contact__intro reveal">Have a project, a role or just an idea? Write to me and let's talk.</p>
+
+          <div class="contact__rows">
+            <div class="row reveal">
+              <span class="row__key">Email</span>
+              <a class="row__val" href="mailto:bhgjona@gmail.com">bhgjona@gmail.com</a>
+              <button class="row__action copy" data-copy="bhgjona@gmail.com">Copy</button>
+            </div>
+            <div class="row reveal">
+              <span class="row__key">LinkedIn</span>
+              <a class="row__val" href="https://www.linkedin.com/in/jobenhaim/" target="_blank" rel="noopener">in/jobenhaim</a>
+              <span class="row__action">↗</span>
+            </div>
+            <div class="row reveal">
+              <span class="row__key">Instagram</span>
+              <a class="row__val" href="https://www.instagram.com/_pskdo" target="_blank" rel="noopener">@_pskdo</a>
+              <span class="row__action">↗</span>
+            </div>
+            <div class="row reveal">
+              <span class="row__key">Based in</span>
+              <span class="row__val">Tel Aviv, Israel</span>
+              <span class="row__action clock">--:--</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portrait: assets/jo.jpg. If the file is missing, this hides itself. -->
+        <figure class="portrait reveal">
+          <div class="portrait__img"><img src="assets/jo.jpg" alt="Jonathan Ben Haim by the water" loading="lazy" onerror="this.closest('figure').remove()" /></div>
+          <figcaption><em>Somewhere between the sky and the ocean.</em></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span class="year"></span> Jonathan Ben Haim</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <button class="lightbox__close" aria-label="Close">Close</button>
+    <div class="lightbox__stage"><div class="lightbox__frame"></div></div>
+    <div class="lightbox__bar">
+      <button class="lightbox__prev" aria-label="Previous project">Prev</button>
+      <div class="lightbox__info"><strong class="lightbox__title"></strong><span class="lightbox__desc"></span></div>
+      <button class="lightbox__next" aria-label="Next project">Next</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+  <script type="module" src="hero3d.js"></script>
+</body>
+</html>
